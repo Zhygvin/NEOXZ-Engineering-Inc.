@@ -1,0 +1,60 @@
+name: NEOXZ Frontend CI
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "App.tsx"
+      - "components/**"
+      - "services/**"
+      - "types.ts"
+      - "package.json"
+      - "vite.config.ts"
+      - "tsconfig.json"
+      - ".github/workflows/frontend-ci.yml"
+  push:
+    branches: ["implementation/**"]
+    paths:
+      - "App.tsx"
+      - "components/**"
+      - "services/**"
+      - "types.ts"
+      - "package.json"
+      - "vite.config.ts"
+      - "tsconfig.json"
+      - ".github/workflows/frontend-ci.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: neoxz-frontend-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package.json
+
+      - name: Bootstrap dependency lockfile
+        run: npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+
+      - name: Install dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Build frontend
+        run: npm run build
+
+      - name: Verify build output exists
+        run: test -s dist/index.html
