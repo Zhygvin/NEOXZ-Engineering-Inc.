@@ -12,6 +12,11 @@ function createRateLimiter({ now = Date.now, limit = MAX_REQUESTS_PER_WINDOW } =
     if (!uid) return res.status(401).json({ error: "Authentication required." });
 
     const current = now();
+    if (buckets.size > 5000) {
+      for (const [key, value] of buckets) {
+        if (current - value.startedAt >= WINDOW_MS) buckets.delete(key);
+      }
+    }
     const bucket = buckets.get(uid);
     if (!bucket || current - bucket.startedAt >= WINDOW_MS) {
       buckets.set(uid, { startedAt: current, count: 1 });
@@ -35,6 +40,13 @@ export function createApp({ verifyIdToken, generateContent, readiness, logger = 
 
   const app = express();
   app.disable("x-powered-by");
+  app.use((_req, res, next) => {
+    res.set("X-Content-Type-Options", "nosniff");
+    res.set("Referrer-Policy", "no-referrer");
+    res.set("Cache-Control", "no-store");
+    res.set("X-Frame-Options", "DENY");
+    next();
+  });
   app.use(express.json({ limit: "32kb", strict: true }));
 
   const allowedOrigins = new Set(
