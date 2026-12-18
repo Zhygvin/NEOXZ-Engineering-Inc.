@@ -52,3 +52,6 @@ jobs:
 
       - name: Verify production dependency tree
         run: npm ls --omit=dev
+
+      - name: Build Cloud Run container
+        run: docker build -t neoxz-shared-gateway:ci .
