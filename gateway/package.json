@@ -1,0 +1,17 @@
+{
+  "name": "@neoxz/shared-api-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test",
+    "check": "node --check src/app.mjs && node --check src/server.mjs && node --check src/validation.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^1.33.0",
+    "express": "^5.1.0",
+    "firebase-admin": "^13.4.0"
+  }
+}
