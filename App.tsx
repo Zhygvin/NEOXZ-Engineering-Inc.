@@ -1,5 +1,4 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
-import { GoogleGenAI, LiveServerMessage, Modality } from "@google/genai";
 import { 
     XMarkIcon, ExclamationTriangleIcon, FingerPrintIcon, VideoCameraIcon, 
     MicrophoneIcon, ShieldCheckIcon, ArrowPathIcon, CubeTransparentIcon, 
@@ -19,7 +18,6 @@ import {
     discoverDigitalFootprint,
     auditEntityAccountability,
     performSecurityScan,
-    generateSovereignCertificate,
     generateBreachDossier,
     analyzeWebResource,
     WebAnalysisResult,
