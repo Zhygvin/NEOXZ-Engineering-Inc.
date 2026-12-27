@@ -242,3 +242,20 @@ Review this manual when project governance, platform capabilities, laws, license
 
 ---
 **Operational statement:** NEOXZ seeks the widest lawful global reach, interoperable participation, and creator-respecting collaboration. It does so through permission, transparency, security, attribution, and evidence—not through circumvention or assumed authority.
+
+
+## 20. Non-Injection and Non-Interference Guarantee
+
+This repository's manuals and skill files are plain-text project instructions. They are not executable code, installers, scripts, browser extensions, plugins, drivers, or system agents.
+
+Loading or reading these documents must not, by itself:
+- inject code, scripts, binaries, commands, prompts into hidden system channels, or executable payloads into a host platform;
+- install, download, compile, or execute software;
+- alter operating-system files, registry/settings, startup items, browser state, network configuration, DNS, certificates, security controls, or access permissions;
+- create accounts, sessions, background processes, scheduled jobs, persistence, telemetry, or remote connections;
+- read, copy, transmit, or modify host or third-party data beyond what the platform explicitly exposes and the user has authorized;
+- override, disable, evade, or interfere with platform security, policies, or other operating systems.
+
+Any separate implementation that performs software installation, code execution, configuration changes, API operations, or data access requires an explicit task scope, valid authority, platform-supported mechanism, least privilege, and appropriate approval. Review source and dependencies before execution. No hidden payloads or silent side effects are permitted.
+
+This is a design and operating requirement for NEOXZ agents; it is not a claim that every external platform has been independently audited.
