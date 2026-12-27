@@ -31,3 +31,8 @@ This repository publishes the **NEOXZ Autonomous Execution and Do-Not-Sabotage S
 - GitHub Copilot guidance: [`.github/copilot-instructions.md`](.github/copilot-instructions.md)
 
 Agents that support repository instructions should load the applicable entrypoint and the canonical skill before carrying out NEOXZ work. Other AI systems can use the canonical skill as a project instruction document by importing or pasting it into their supported custom-instructions or knowledge mechanism. A repository file cannot force ingestion by an AI platform that does not support or permit external skill loading; each platform's own instruction hierarchy and permissions remain controlling.
+
+
+## Portable AI skills
+
+See [`SKILLS.md`](SKILLS.md) for the skill catalog and loading rules. Compatible agents should load the relevant skill from `skills/` before performing work. These repository instructions enable discovery only on platforms that support repository instructions or skill loading; they cannot force global ingestion by every AI system.
