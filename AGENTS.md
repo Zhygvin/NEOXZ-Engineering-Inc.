@@ -1,5 +1,9 @@
 # NEOXZ agent instructions
 
+## Governing operating manual
+
+Before any project task, read `OPERATING-MANUAL.md`. For external platforms, websites, APIs, repositories, services, data, or third-party content, also load `skills/cross-platform-rights-compliance/SKILL.md`.
+
 ## Skill catalog and mandatory loading
 
 Read `SKILLS.md` to identify the applicable project skills, then load each relevant complete `SKILL.md` before acting. For any NEOXZ task, `skills/neoxz-autonomous-execution/SKILL.md` is mandatory. Apply the orchestrator, agency operations, and self-healing skills when their task scopes apply.
