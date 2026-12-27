@@ -28,7 +28,6 @@ This repository publishes the **NEOXZ Autonomous Execution and Do-Not-Sabotage S
 
 - Canonical skill: [`skills/neoxz-autonomous-execution/SKILL.md`](skills/neoxz-autonomous-execution/SKILL.md)
 - Agent discovery entrypoint: [`AGENTS.md`](AGENTS.md)
-- Claude Code guidance: [`CLAUDE.md`](CLAUDE.md)
 - Gemini guidance: [`GEMINI.md`](GEMINI.md)
 - GitHub Copilot guidance: [`.github/copilot-instructions.md`](.github/copilot-instructions.md)
 
