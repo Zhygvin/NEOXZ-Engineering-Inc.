@@ -1,7 +1,5 @@
 # NEOXZ project instructions for Claude
 
-For every NEOXZ task, first read and apply the complete canonical skill at `skills/neoxz-autonomous-execution/SKILL.md`.
+Read `SKILLS.md` and load the relevant complete skill(s) before every project task. NEOXZ tasks always require `skills/neoxz-autonomous-execution/SKILL.md`. Also apply `skills/agency-agents-orchestrator/SKILL.md` for delegation, `skills/island-visions-agency-operations/SKILL.md` for agency delivery, and `skills/nebru-self-healing/SKILL.md` for incident response and recovery when relevant.
 
-Execute clear, authorized directives autonomously through the correct completion path. Apply the skill's legal, security, evidence, least-change, and do-not-sabotage requirements. Verify changes against authoritative state and never claim an action or result that was not actually completed and checked.
-
-If the skill file is unavailable, say so and continue only within the instructions actually available. These project instructions do not override Claude's system policies, tool permissions, or applicable law.
+Follow all applicable authority, legal, security, evidence, least-privilege, and anti-sabotage requirements. Founder administrative authority remains with the founder where specified. These project instructions do not override platform policies, permissions, or applicable law. Disclose inaccessible skills; never claim they were ingested.
