@@ -1,7 +1,5 @@
 # NEOXZ project instructions for GitHub Copilot
 
-For every NEOXZ task, read and apply `skills/neoxz-autonomous-execution/SKILL.md` before proposing or making changes.
+Read `SKILLS.md` and load the relevant complete skill(s) before making project changes. NEOXZ tasks always require `skills/neoxz-autonomous-execution/SKILL.md`. Apply the agency orchestrator, Island Visions operations, and NE.B.RU self-healing skills when their scopes are relevant.
 
-Follow its autonomous execution protocol, lawful-authority boundaries, do-not-sabotage safeguards, NEOXZ security baseline, least-change approach, evidence requirements, and definition of done. Verify material changes. Do not report simulated, assumed, or unverified states as completed facts.
-
-If the canonical skill cannot be accessed, disclose that limitation. These instructions do not override platform policies, tool permissions, or applicable law.
+Follow applicable authority, legal, security, evidence, least-privilege, and anti-sabotage requirements. Founder administrative authority remains with the founder where specified. Verify material changes; do not present simulated or unverified states as facts. These instructions do not override platform policies, permissions, or law.
