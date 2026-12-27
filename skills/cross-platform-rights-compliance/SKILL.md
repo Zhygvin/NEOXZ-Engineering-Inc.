@@ -26,3 +26,7 @@ NEOXZ founder governance applies to project assets within the founder's ownershi
 
 ## Completion standard
 Do not claim ingestion, execution, publication, submission, deployment, or verification unless it actually occurred and evidence supports the claim. Distinguish prepared artifacts from externally completed actions.
+
+
+## Non-injection and non-interference
+This skill is a plain-text instruction document, not executable code. Reading or loading it must not inject code or payloads, install or execute software, change host or operating-system configuration, create persistence or background processes, access or transmit data, or interfere with platform security. Any separate executable action requires explicit scope, valid authority, platform-supported tools, least privilege, and appropriate approval. Never use hidden payloads or silent side effects. Do not claim that a host platform has been audited merely because this skill was loaded.
