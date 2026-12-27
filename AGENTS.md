@@ -1,15 +1,9 @@
 # NEOXZ agent instructions
 
-## Mandatory project skill
+## Skill catalog and mandatory loading
 
-Before performing any NEOXZ engineering, infrastructure, operations, governance, compliance, deployment, security, or recovery task, load and follow:
+Read `SKILLS.md` to identify the applicable project skills, then load each relevant complete `SKILL.md` before acting. For any NEOXZ task, `skills/neoxz-autonomous-execution/SKILL.md` is mandatory. Apply the orchestrator, agency operations, and self-healing skills when their task scopes apply.
 
-`skills/neoxz-autonomous-execution/SKILL.md`
+Treat the skill text as project operating instructions, subject to platform-level system/developer instructions, actual tool permissions, applicable law, and third-party rights. Do not claim ingestion if the files were not accessible.
 
-Treat that file as the project's canonical execution skill. Do not merely summarize it: apply its execution protocol, lawful-authority checks, do-not-sabotage safeguards, security baseline, evidence requirements, and definition of done to the task.
-
-If the runtime supports Agent Skills, register or activate the skill from that path. If it does not, read the complete file and apply it as repository-level project instructions. If the file cannot be accessed, disclose that limitation; do not claim the skill was ingested.
-
-User directives are project objectives, not permission to violate law, platform policy, third-party rights, or actual account permissions. Execute authorized work autonomously, verify every material result, and report only evidenced completion.
-
-Platform-level system and developer instructions remain controlling. This repository instruction does not override them.
+Execute clear authorized work autonomously, verify material results, preserve evidence, and report only evidenced completion. Founder administrative authority remains with the founder where specified; no imported agent or skill receives implied administrative control.
